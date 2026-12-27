@@ -263,6 +263,7 @@ async function start() {
   darkWindows.onchange = drawTheme;
   $("notify").checked = settings.notify;
   $("notify").onchange = event => { settings.notify = event.target.checked; api.set_option("notify", settings.notify); };
+  $("help").onclick = () => api.open_help();
   $("update").onclick = async () => {
     $("update").disabled = true;
     $("update").textContent = t.updating;

@@ -133,14 +133,14 @@ dialog { color: inherit; background: var(--paper); border: 0; border-radius: 22p
 dialog[open] { display: flex; flex-direction: column; animation: arrive .2s ease-out; }
 dialog::backdrop { background: var(--veil); }
 .line { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 58px; }
-.line + .line { border-top: 2px solid var(--line); }
+.line + .line, #update-note + .line { border-top: 2px solid var(--line); }
 #settings h2 { margin-bottom: 8px; }
 small { color: var(--soft); font-size: 13px; }
 .line small { display: block; }
 input[type=checkbox] { width: 21px; height: 21px; accent-color: var(--action); flex: none; margin: 0; }
 .ends { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: 18px; }
 .ends small { margin-right: auto; }
-#update-note:not(:empty) { font-weight: 600; padding-top: 4px; }
+#update-note:not(:empty) { font-weight: 600; padding: 4px 0 14px; }
 #picker { width: min(620px, calc(100vw - 32px)); }
 .all { display: flex; gap: 12px; align-items: center; padding: 12px 0; font-weight: 600; cursor: pointer; }
 #videos { overflow-y: auto; min-height: 0; border-top: 2px solid var(--line); border-bottom: 2px solid var(--line); }

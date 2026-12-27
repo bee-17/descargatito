@@ -49,7 +49,7 @@
   const PLAYLIST = lang === "es" ? "Tardes de gatos" : "Cat afternoons";
 
   const api = {
-    setup: async () => ({ version: "1.1.0 (demo)", engine: "demo", video: VIDEO, audio: AUDIO, left: 0, settings,
+    setup: async () => ({ version: "1.1.1 (demo)", engine: "demo", video: VIDEO, audio: AUDIO, left: 0, settings,
       qualities: Object.fromEntries([...VIDEO, ...AUDIO].map(f => [f, VIDEO.includes(f) ? HEIGHTS : ["wav", "flac"].includes(f) ? ["best"] : RATES])) }),
     state: async () => { advance(); return { paused, jobs: jobs.map(job => ({ ...job })) }; },
     add_links: async (text, options) => {
@@ -77,6 +77,7 @@
     set_paused: async value => { paused = value; },
     set_parallel: async value => { settings.parallel = value; },
     update_engine: async () => { await new Promise(done => setTimeout(done, 1200)); return { status: "current" }; },
+    open_help: async () => { open("https://forms.gle/dHQvcR6xyeLvorWt9", "_blank", "noopener"); },
     choose_folder: async () => settings.folder,
   };
   window.pywebview = { api: new Proxy(api, { get: (own, name) => own[name] || (async () => true) }) };

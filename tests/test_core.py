@@ -7,6 +7,7 @@ import time
 import pytest
 
 from descargatito import engine, formats, settings, updater
+from descargatito import api as bridge
 from descargatito.api import find_links, valid_pending
 from descargatito.jobs import Queue, free_path
 
@@ -220,6 +221,13 @@ def test_convert_reports_bad_file(tmp_path):
     with pytest.raises(engine.EngineError) as error:
         engine.convert(bad, "mp3", "192", tmp_path, lambda *_: None, lambda: False)
     assert error.value.code == "bad_file"
+
+
+def test_help_opens_the_form(monkeypatch):
+    opened = []
+    monkeypatch.setattr(bridge.os, "startfile", opened.append)
+    bridge.Api.open_help(None)
+    assert opened == [bridge.HELP_FORM]
 
 
 def test_reads_times():

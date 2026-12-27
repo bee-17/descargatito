@@ -15,6 +15,7 @@ from .jobs import SAVED, Queue
 from .notify import notify
 
 LINK = re.compile(r"https?://[^\s<>\"']+", re.I)
+HELP_FORM = "https://forms.gle/dHQvcR6xyeLvorWt9"
 PENDING = settings.DATA / "pendientes.json"
 
 
@@ -105,6 +106,9 @@ class Api:
         if chosen:
             self._save(folder=str(chosen[0]))
         return self._settings["folder"]
+
+    def open_help(self):
+        os.startfile(HELP_FORM)
 
     def update_engine(self):
         if not self._updating.acquire(blocking=False):
