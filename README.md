@@ -15,6 +15,7 @@ Baja [Descargatito.zip](https://github.com/bee-17/descargatito/releases/latest/d
 ## Qué hace
 
 - Pegas uno o varios enlaces, o una playlist (hasta 200 videos) y eliges cuáles quieres.
+- Probada con enlaces públicos de YouTube, Instagram, TikTok y Facebook.
 - Guarda en MP4, MKV, WEBM, MP3, M4A, WAV, FLAC u OPUS, con la calidad que elijas.
 - Baja de 1 a 5 videos a la vez. Puedes pausar la cola, cancelar y reintentar.
 - Convierte archivos que ya tienes en tu PC: los eliges o los arrastras a la ventana.
