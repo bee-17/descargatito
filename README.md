@@ -10,6 +10,8 @@ App de escritorio para Windows que descarga y convierte video y audio en cola, c
 
 Baja [Descargatito.zip](https://github.com/bee-17/descargatito/releases/latest/download/Descargatito.zip), extráelo y abre `Descargatito.exe`. Funciona en Windows 10 y 11 de 64 bits, sin instalar nada más: ya trae ffmpeg y Deno.
 
+¿Algo falló o tienes una idea? [Cuéntamelo en este formulario](https://forms.gle/dHQvcR6xyeLvorWt9).
+
 ## Qué hace
 
 - Pegas uno o varios enlaces, o una playlist (hasta 200 videos) y eliges cuáles quieres.

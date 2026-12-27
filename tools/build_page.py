@@ -4,6 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parents[1]
 DOCS = ROOT / "docs"
+FORM = "https://forms.gle/dHQvcR6xyeLvorWt9"
 ZIP = "https://github.com/bee-17/descargatito/releases/latest/download/Descargatito.zip"
 BALL = ('<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 '
         '23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg>')
@@ -30,6 +31,7 @@ TEXTS = {
         "install": "Ábrela en tres pasos",
         "install_steps": [("Descarga", "Guarda el archivo .zip en tu PC."), ("Extrae", "Clic derecho en el .zip y elige <strong>Extraer todo</strong>. No la abras desde adentro del .zip."), ("Abre", "Entra a la carpeta y haz doble clic en <strong>Descargatito</strong>. No hay que instalar nada más.")],
         "warning": "Si Windows dice que protegió tu PC, pulsa <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>. Sale porque la app es nueva y no tiene una firma digital pagada. Descárgala solo desde esta página.",
+        "help": "¿Algo falló o tienes una idea?", "help_link": "Cuéntamelo en este formulario",
         "fair": "Para contenido que puedes guardar",
         "fair_text": "<p>Está pensada para tus propios videos, obras con licencia libre o material que tengas permiso de guardar. No descarga contenido con protección DRM.</p><p>Respeta los derechos de autor y las condiciones de cada sitio. Descargatito no está afiliada a YouTube ni a ningún otro servicio.</p>",
         "rights": "Todos los derechos reservados.",
@@ -55,6 +57,7 @@ TEXTS = {
         "install": "Open it in three steps",
         "install_steps": [("Download", "Save the .zip file to your PC."), ("Extract", "Right-click the .zip and choose <strong>Extract All</strong>. Don't open the app from inside the .zip."), ("Open", "Go into the folder and double-click <strong>Descargatito</strong>. There's nothing else to install.")],
         "warning": "If Windows says it protected your PC, click <strong>More info</strong> and then <strong>Run anyway</strong>. It appears because the app is new and has no paid digital signature. Only download it from this page.",
+        "help": "Something went wrong, or have an idea?", "help_link": "Tell me in this form",
         "fair": "For content you're allowed to keep",
         "fair_text": "<p>It's meant for your own videos, freely licensed works, or material you have permission to save. It doesn't download DRM-protected content.</p><p>Respect copyright and each site's terms. Descargatito isn't affiliated with YouTube or any other service.</p>",
         "rights": "All rights reserved.",
@@ -81,7 +84,7 @@ def main():
         install = "".join(f"<li><h3>{name}</h3><p>{text}</p></li>" for name, text in texts["install_steps"])
         folder = DOCS / texts["path"]
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "index.html").write_text(page.format(**{**texts, "lang": lang, "steps": steps, "install_steps": install, "zip": ZIP}), "utf-8", newline="\n")
+        (folder / "index.html").write_text(page.format(**{**texts, "lang": lang, "steps": steps, "install_steps": install, "zip": ZIP, "form": FORM}), "utf-8", newline="\n")
     (DOCS / ".nojekyll").touch()
 
 
