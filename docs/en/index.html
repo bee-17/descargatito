@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Descargatito. © 2026 bee-17. Todos los derechos reservados. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargatito: download manager and media converter</title>
+<meta name="description" content="A Windows desktop app that downloads and converts video and audio in a queue, looked after by a cat.">
+<meta name="author" content="bee-17">
+<meta property="og:title" content="Descargatito">
+<meta property="og:description" content="A Windows desktop app that downloads and converts video and audio in a queue, looked after by a cat.">
+<meta property="og:image" content="https://bee-17.github.io/descargatito/app-en.png">
+<link rel="canonical" href="https://bee-17.github.io/descargatito/en/">
+<link rel="alternate" hreflang="es" href="https://bee-17.github.io/descargatito/">
+<link rel="alternate" hreflang="en" href="https://bee-17.github.io/descargatito/en/">
+<link rel="icon" href="../demo/icon.ico">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<div class="sky">
+<header class="top"><b><img src="../demo/icon.ico" alt="">Descargatito</b><nav><a href="../" lang="es" hreflang="es">Español</a></nav></header>
+<main>
+  <section class="hero"><h1>A download queue looked after by a cat</h1><div><p>Descargatito is a Windows app that downloads and converts video and audio, several at a time. The yarn rolls along with the progress and the cat keeps an eye on it.</p><a class="download" href="https://github.com/bee-17/descargatito/releases/latest/download/Descargatito.zip">Download for Windows</a><small>Free, 105 MB. 64-bit Windows 10 or 11.</small></div></section>
+  <section class="demo" aria-label="Demo"><iframe src="../demo/index.html?lang=en" title="Descargatito demo"></iframe></section>
+  <p class="hint">This is the app's real interface with simulated downloads: nothing is downloaded or uploaded here. Press Add to see how you choose from a playlist.</p>
+</main>
+</div>
+<main>
+  <section class="inside">
+    <h2>What happens under the cat</h2>
+    <p>The window is HTML, CSS and JavaScript with no frameworks. Python does the heavy lifting, with yt-dlp and ffmpeg.</p>
+    <ol class="path">
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Several at once, no collisions</h3><p>Each download runs in its own thread and its own temporary folder. Only the finished file reaches yours, so cancelling leaves nothing behind and never replaces something you already had.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>One progress line per video</h3><p>Picture and sound usually download separately. The app adds up both sizes from the start so the yarn never rolls back.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Errors that make sense</h3><p>A private video, a lost connection or a full disk is explained in one clear sentence. If one fails, the rest carry on.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>An engine that renews itself</h3><p>Sites change often. The app fetches the new version of yt-dlp, checks its hash and tests it in a separate process before using it. If it won't load, the previous one comes back.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Closing loses nothing</h3><p>The pending queue saves itself. Next time you open the app, you decide whether to continue.</p></li></ol>
+  </section>
+  <section class="install"><h2>Open it in three steps</h2><ol><li><h3>Download</h3><p>Save the .zip file to your PC.</p></li><li><h3>Extract</h3><p>Right-click the .zip and choose <strong>Extract All</strong>. Don't open the app from inside the .zip.</p></li><li><h3>Open</h3><p>Go into the folder and double-click <strong>Descargatito</strong>. There's nothing else to install.</p></li></ol><p>If Windows says it protected your PC, click <strong>More info</strong> and then <strong>Run anyway</strong>. It appears because the app is new and has no paid digital signature. Only download it from this page.</p></section>
+  <section class="fair"><h2>For content you're allowed to keep</h2><div><p>It's meant for your own videos, freely licensed works, or material you have permission to save. It doesn't download DRM-protected content.</p><p>Respect copyright and each site's terms. Descargatito isn't affiliated with YouTube or any other service.</p></div></section>
+</main>
+<footer>© 2026 bee-17. All rights reserved.</footer>
+</body>
+</html>

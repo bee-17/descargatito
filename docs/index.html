@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Descargatito. © 2026 bee-17. Todos los derechos reservados. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargatito: gestor de descargas y conversor multimedia</title>
+<meta name="description" content="App de escritorio para Windows que descarga y convierte video y audio en cola, cuidada por un gatito.">
+<meta name="author" content="bee-17">
+<meta property="og:title" content="Descargatito">
+<meta property="og:description" content="App de escritorio para Windows que descarga y convierte video y audio en cola, cuidada por un gatito.">
+<meta property="og:image" content="https://bee-17.github.io/descargatito/app-es.png">
+<link rel="canonical" href="https://bee-17.github.io/descargatito/">
+<link rel="alternate" hreflang="es" href="https://bee-17.github.io/descargatito/">
+<link rel="alternate" hreflang="en" href="https://bee-17.github.io/descargatito/en/">
+<link rel="icon" href="demo/icon.ico">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="sky">
+<header class="top"><b><img src="demo/icon.ico" alt="">Descargatito</b><nav><a href="en/" lang="en" hreflang="en">English</a></nav></header>
+<main>
+  <section class="hero"><h1>Una cola de descargas cuidada por un gatito</h1><div><p>Descargatito es una app para Windows que baja y convierte video y audio, varios a la vez. El ovillo rueda con el avance y el gatito lo sigue con la mirada.</p><a class="download" href="https://github.com/bee-17/descargatito/releases/latest/download/Descargatito.zip">Descargar para Windows</a><small>Gratis, 105 MB. Windows 10 u 11 de 64 bits.</small></div></section>
+  <section class="demo" aria-label="Demo"><iframe src="demo/index.html?lang=es" title="Demo de Descargatito"></iframe></section>
+  <p class="hint">Es la interfaz real de la app con descargas simuladas: aquí no se baja ni se sube nada. Pulsa Agregar para ver cómo se elige de una playlist.</p>
+</main>
+</div>
+<main>
+  <section class="inside">
+    <h2>Lo que pasa debajo del gatito</h2>
+    <p>La ventana está hecha con HTML, CSS y JavaScript sin frameworks. El trabajo pesado lo hace Python, con yt-dlp y ffmpeg.</p>
+    <ol class="path">
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Varios a la vez, sin pisarse</h3><p>Cada descarga corre en su propio hilo y en su propia carpeta temporal. Solo el archivo terminado llega a tu carpeta, así que cancelar no deja restos ni reemplaza algo que ya tenías.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Un solo avance por video</h3><p>La imagen y el sonido suelen bajar por separado. La app suma el peso de ambos desde el inicio para que el ovillo nunca retroceda.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Errores que se entienden</h3><p>Un video privado, una conexión caída o un disco lleno se explican con una frase clara. Si uno falla, los demás siguen.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Un motor que se renueva</h3><p>Los sitios cambian seguido. La app baja la versión nueva de yt-dlp, comprueba su huella SHA-256 y la prueba en otro proceso antes de usarla. Si no carga, vuelve a la anterior.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2705f"/><path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34" fill="none" stroke="#cc4a3d" stroke-width="2" stroke-linecap="round"/></svg><h3>Nada se pierde al cerrar</h3><p>La cola pendiente se guarda sola. Al abrir de nuevo, eliges si quieres continuar.</p></li></ol>
+  </section>
+  <section class="install"><h2>Ábrela en tres pasos</h2><ol><li><h3>Descarga</h3><p>Guarda el archivo .zip en tu PC.</p></li><li><h3>Extrae</h3><p>Clic derecho en el .zip y elige <strong>Extraer todo</strong>. No la abras desde adentro del .zip.</p></li><li><h3>Abre</h3><p>Entra a la carpeta y haz doble clic en <strong>Descargatito</strong>. No hay que instalar nada más.</p></li></ol><p>Si Windows dice que protegió tu PC, pulsa <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>. Sale porque la app es nueva y no tiene una firma digital pagada. Descárgala solo desde esta página.</p></section>
+  <section class="fair"><h2>Para contenido que puedes guardar</h2><div><p>Está pensada para tus propios videos, obras con licencia libre o material que tengas permiso de guardar. No descarga contenido con protección DRM.</p><p>Respeta los derechos de autor y las condiciones de cada sitio. Descargatito no está afiliada a YouTube ni a ningún otro servicio.</p></div></section>
+</main>
+<footer>© 2026 bee-17. Todos los derechos reservados.</footer>
+</body>
+</html>

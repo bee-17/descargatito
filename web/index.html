@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: http: data:">
+<title>Descargatito</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="ball" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="18" fill="var(--yarn)"/>
+    <g fill="none" stroke="var(--yarn-dark)" stroke-width="2" stroke-linecap="round">
+      <path d="M5 13c9-5 20-4 29 4M3 21c10-6 23-4 32 5M6 30c8-5 18-4 25 2M14 4c-5 9-5 22 1 32M23 3c-4 9-4 23 2 34"/>
+    </g>
+  </symbol>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.4"/><circle cx="9" cy="17" r="2.4"/></symbol>
+    <symbol id="i-cancel" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-remove" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-retry" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2-5l2 2M19 4v5h-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+    <symbol id="i-show" viewBox="0 0 24 24"><path d="M3 18V6h6l2 3h10v9z"/></symbol>
+    <symbol id="i-choose" viewBox="0 0 24 24"><path d="M4 7l1.5 1.5L8 5.500M4 16l1.5 1.500L8 14.500M12 7h8M12 16h8"/></symbol>
+  </g>
+</svg>
+
+<header>
+  <h1>Descargatito</h1>
+  <button id="open-settings" class="quiet icon-text"><svg class="i"><use href="#i-gear"/></svg><span data-t="settings"></span></button>
+</header>
+
+<main>
+  <div class="perch" aria-hidden="true">
+    <svg id="cat" class="asleep" viewBox="0 0 270 116">
+      <g class="zzz"><text x="196" y="26">z</text><text x="212" y="14">z</text></g>
+      <path class="tail" d="M42 98C8 100 4 64 24 58" fill="none" stroke="var(--fur-dark)" stroke-width="13" stroke-linecap="round"/>
+      <path class="back" d="M32 116c-6-46 26-68 74-66l70 66z" fill="var(--fur)"/>
+      <path d="M62 60c4 9 4 16 1 24M80 54c4 9 4 17 1 25" fill="none" stroke="var(--fur-dark)" stroke-width="7" stroke-linecap="round"/>
+      <g class="head">
+        <path d="M108 46l-1-31q0-6 6-3l24 16h22l24-16q6-3 6 3l-1 31z" fill="var(--fur)"/>
+        <path d="M115 34l0-11 13 9zM181 34l0-11-13 9z" fill="var(--blush)"/>
+        <ellipse cx="148" cy="68" rx="49" ry="40" fill="var(--fur)"/>
+        <path d="M148 29v12M135 31l2 9M161 31l-2 9" stroke="var(--fur-dark)" stroke-width="5" stroke-linecap="round"/>
+        <g class="open"><g class="gaze">
+          <ellipse cx="129" cy="67" rx="6" ry="7.5" fill="#213a4f"/><ellipse cx="167" cy="67" rx="6" ry="7.5" fill="#213a4f"/>
+          <circle cx="131" cy="64" r="2.1" fill="#fff"/><circle cx="169" cy="64" r="2.1" fill="#fff"/>
+        </g></g>
+        <path class="closed" d="M122 67q7 6 14 0M160 67q7 6 14 0" fill="none" stroke="#213a4f" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="115" cy="80" rx="7" ry="4.5" fill="var(--blush)"/><ellipse cx="181" cy="80" rx="7" ry="4.5" fill="var(--blush)"/>
+        <path d="M140 79q4 5 8 0q4 5 8 0" fill="none" stroke="#213a4f" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M145 74h6l-3 4z" fill="#213a4f"/>
+      </g>
+      <rect x="112" y="101" width="28" height="20" rx="10" fill="#fff"/><rect x="156" y="101" width="28" height="20" rx="10" fill="#fff"/>
+      <path d="M232 112C246 116 256 114 270 113" fill="none" stroke="var(--yarn)" stroke-width="3"/>
+      <g class="toy"><svg x="204" y="80" width="34" height="34"><use href="#ball"/></svg></g>
+    </svg>
+  </div>
+
+  <p id="left" class="banner" hidden><span></span><button id="left-yes" data-t="leftYes"></button><button id="left-no" class="quiet" data-t="leftNo"></button></p>
+
+  <form id="add">
+    <label for="links" data-t="paste"></label>
+    <div class="paste">
+      <textarea id="links" rows="1" spellcheck="false" placeholder="https://"></textarea>
+      <button type="submit" class="primary" data-t="add"></button>
+    </div>
+    <div class="choices">
+      <fieldset><legend data-t="video"></legend><div class="chips" id="video"></div></fieldset>
+      <fieldset><legend data-t="audio"></legend><div class="chips" id="audio"></div></fieldset>
+      <label class="field"><span data-t="quality"></span><select id="quality"></select></label>
+    </div>
+    <div class="choices extras">
+      <fieldset><legend data-t="trim"></legend><div class="times">
+        <input id="start" inputmode="numeric" placeholder="0:00" size="6"><span data-t="to"></span><input id="end" inputmode="numeric" size="6">
+      </div></fieldset>
+      <label class="field"><span data-t="subs"></span><select id="subs"></select></label>
+      <div class="field local"><span data-t="local"></span><button type="button" id="files" data-t="files"></button></div>
+    </div>
+    <p id="notice" role="status"></p>
+  </form>
+
+  <section aria-labelledby="queue-title">
+    <div class="bar">
+      <h2 id="queue-title"></h2>
+      <button id="pause" class="quiet"></button>
+      <button id="clear" class="quiet" data-t="clear"></button>
+    </div>
+    <ol id="jobs"></ol>
+    <p id="empty" data-t="empty"></p>
+  </section>
+</main>
+
+<footer>
+  <button id="folder" class="quiet"></button>
+  <button id="change" class="quiet" data-t="change"></button>
+  <label class="field"><span data-t="parallel"></span>
+    <select id="parallel"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+</footer>
+
+<div id="drop" hidden><div><svg width="96" height="96" aria-hidden="true"><use href="#ball"/></svg><p data-t="drop"></p></div></div>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <h2 id="settings-title" data-t="settings"></h2>
+  <label class="line"><span data-t="language"></span><select id="lang"><option value="es">Español</option><option value="en">English</option></select></label>
+  <label class="line"><span data-t="theme"></span><select id="theme"></select></label>
+  <label class="line"><span data-t="notify"></span><input type="checkbox" id="notify"></label>
+  <div class="line"><span><span data-t="engine"></span><small id="engine"></small></span><button id="update" data-t="update"></button></div>
+  <p id="update-note" role="status"></p>
+  <div class="ends"><small id="version"></small><button class="primary" data-close data-t="close"></button></div>
+</dialog>
+
+<dialog id="picker" aria-labelledby="picker-title">
+  <h2 id="picker-title"></h2>
+  <label class="all"><input type="checkbox" id="all"><span data-t="all"></span></label>
+  <ul id="videos"></ul>
+  <div class="ends"><button class="quiet" data-close data-t="later"></button><button class="primary" id="pick"></button></div>
+</dialog>
+
+<template id="job">
+  <li>
+    <div class="thumb"><span class="fmt"></span><img alt="" hidden><span class="time"></span></div>
+    <div class="body">
+      <p class="title"></p>
+      <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i class="thread"></i><svg class="ball"><use href="#ball"/></svg></div>
+      <p class="info"><span class="state"></span><span class="detail"></span></p>
+    </div>
+    <div class="tools"></div>
+  </li>
+</template>
+<template id="video-row"><li><label><input type="checkbox"><span class="thumb"><img alt=""><span class="time"></span></span><span class="title"></span></label></li></template>
+<script src="i18n.js"></script>
+<script src="cat.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
