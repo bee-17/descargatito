@@ -49,7 +49,7 @@
   const PLAYLIST = lang === "es" ? "Tardes de gatos" : "Cat afternoons";
 
   const api = {
-    setup: async () => ({ version: "1.1.1 (demo)", engine: "demo", video: VIDEO, audio: AUDIO, left: 0, settings,
+    setup: async () => ({ version: "1.1.2 (demo)", engine: "demo", video: VIDEO, audio: AUDIO, left: 0, settings,
       qualities: Object.fromEntries([...VIDEO, ...AUDIO].map(f => [f, VIDEO.includes(f) ? HEIGHTS : ["wav", "flac"].includes(f) ? ["best"] : RATES])) }),
     state: async () => { advance(); return { paused, jobs: jobs.map(job => ({ ...job })) }; },
     add_links: async (text, options) => {

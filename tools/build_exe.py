@@ -24,6 +24,7 @@ NOT_SHIPPED = {"pip", "pytest", "pluggy", "iniconfig", "pygments", "colorama", "
                "pyinstaller-hooks-contrib", "pywin32-ctypes", "deno"}
 shutil.copytree(ROOT / "licenses", APP / "licencias", dirs_exist_ok=True)
 shutil.copy(ROOT / "LICENSE", APP / "LICENSE.txt")
+shutil.copy(ROOT / "tools" / "Descargatito.exe.config", APP)  # sin esto no abre si el .zip viene de internet
 shutil.copy(Path(sys.base_prefix) / "LICENSE.txt", APP / "licencias" / "Python.txt")
 for package in importlib.metadata.distributions():
     name = package.metadata["Name"]
